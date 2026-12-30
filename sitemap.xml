@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Live domain on GitHub Pages. Once you purchase elbeshstudio.com and link it via CNAME,
+       replace https://elbeshstudio.github.io with https://elbeshstudio.com below. -->
+  <url>
+    <loc>https://elbeshstudio.github.io/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elbeshstudio.github.io/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elbeshstudio.github.io/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elbeshstudio.github.io/" />
+    <image:image>
+      <image:loc>https://elbeshstudio.github.io/assets/images/og-cover.jpg</image:loc>
+      <image:title>ELBESH STUDIO | البش ستوديو — Creative &amp; Digital Solutions</image:title>
+      <image:caption>Elbesh Studio creative and digital solutions agency in Egypt serving clients worldwide.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://elbeshstudio.github.io/assets/images/LogoLoader.png</image:loc>
+      <image:title>ELBESH STUDIO Logo — شعار البش ستوديو</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elbeshstudio.github.io/assets/images/digitals-1.jpg</image:loc>
+      <image:title>Wallpapers Pack — DO MORE by Elbesh Studio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elbeshstudio.github.io/assets/images/digitals-2.jpg</image:loc>
+      <image:title>Posters Pack — Dev Series by Elbesh Studio</image:title>
+    </image:image>
+  </url>
+</urlset>

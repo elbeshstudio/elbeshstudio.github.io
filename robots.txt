@@ -1,0 +1,6 @@
+# robots.txt for ELBESH STUDIO | البش ستوديو
+User-agent: *
+Allow: /
+
+# Sitemap location (switch to https://elbeshstudio.com/sitemap.xml once custom domain is live)
+Sitemap: https://elbeshstudio.github.io/sitemap.xml

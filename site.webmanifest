@@ -1,0 +1,20 @@
+{
+  "name": "ELBESH STUDIO | البـش ستوديـو",
+  "short_name": "Elbesh Studio",
+  "description": "Creative & Digital Solutions Agency — Branding, Visual Identity, Digital Marketing, Photography, Creative Production & Website Development. وكالة إبداعية ورقمية متكاملة.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080C12",
+  "theme_color": "#080C12",
+  "icons": [
+    {
+      "src": "./assets/images/favicon.png",
+      "sizes": "500x500",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
