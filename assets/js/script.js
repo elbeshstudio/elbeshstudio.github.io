@@ -186,6 +186,196 @@
       .join('');
   };
 
+  /* ------------------------------------------------------------------------
+     GRAPHIC DESIGN SHOWCASE + LIGHTBOX MODAL
+  ------------------------------------------------------------------------- */
+  const renderGraphicDesign = () => {
+    const grid = document.querySelector('[data-gd-grid]');
+    if (!grid || !DATA || !DATA.graphicDesign) return;
+
+    grid.innerHTML = DATA.graphicDesign
+      .map((item, i) => {
+        const visual = item.image
+          ? `<img src="${esc(item.image)}" alt="${esc(item.title)} — ${esc(item.category)}" class="gd-real-img" loading="lazy" decoding="async">`
+          : `
+            <div class="gd-canvas ${esc(item.theme)}">
+              <div class="gd-canvas-art" aria-hidden="true"></div>
+              <div class="gd-canvas-top">
+                <span class="gd-canvas-idx">${esc(item.index)}</span>
+                <span class="gd-canvas-cat">${esc(item.category)}</span>
+              </div>
+              <div class="gd-canvas-center">
+                <span class="gd-canvas-ar font-arabic" dir="rtl" lang="ar">${esc(item.arabicTitle)}</span>
+                <span class="gd-canvas-title">${esc(item.title)}</span>
+              </div>
+              <div class="gd-canvas-bottom">
+                <span>${esc(item.tag)}</span>
+                <span class="gd-slot-pill">Mockup Slot</span>
+              </div>
+            </div>`;
+
+        return `
+        <button type="button" class="gd-card gd-ratio-${esc(item.ratio.replace('/', '-'))}"
+                data-gd-category="${esc(item.filter)}"
+                data-gd-index="${i}"
+                data-cursor-text="View"
+                style="transition-delay: ${(i % 3) * 0.07}s"
+                aria-label="Preview ${esc(item.title)}">
+          <div class="gd-media">
+            ${visual}
+            <div class="gd-hover-veil">
+              <span class="gd-view-pill">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/>
+                </svg>
+                <span>Preview Concept</span>
+              </span>
+            </div>
+          </div>
+          <div class="gd-meta">
+            <div>
+              <h3 class="gd-title">${esc(item.title)}</h3>
+              <p class="gd-sub">${esc(item.tag)}</p>
+            </div>
+            <span class="gd-ar font-arabic" dir="rtl" lang="ar">${esc(item.arabicTitle)}</span>
+          </div>
+        </button>`;
+      })
+      .join('');
+
+    // Pre-select Digital Design service when clicking section CTA
+    const inquireBtn = document.querySelector('[data-gd-inquire]');
+    if (inquireBtn) {
+      inquireBtn.addEventListener('click', () => {
+        const select = document.getElementById('clientService');
+        if (select) select.value = 'Digital Design & Creative Production';
+      });
+    }
+
+    // Lightbox modal binding
+    const modal = document.getElementById('gdModal');
+    if (!modal) return;
+    const modalMedia = modal.querySelector('[data-gd-modal-media]');
+    const modalCat = modal.querySelector('[data-gd-modal-cat]');
+    const modalAr = modal.querySelector('[data-gd-modal-ar]');
+    const modalTitle = modal.querySelector('[data-gd-modal-title]');
+    const modalTag = modal.querySelector('[data-gd-modal-tag]');
+    const modalDesc = modal.querySelector('[data-gd-modal-desc]');
+    const modalCta = modal.querySelector('[data-gd-modal-cta]');
+    const closers = modal.querySelectorAll('[data-gd-close]');
+
+    const closeModal = () => {
+      modal.classList.remove('is-open');
+      document.body.style.overflow = '';
+      window.setTimeout(() => {
+        if (!modal.classList.contains('is-open')) modal.hidden = true;
+      }, 280);
+    };
+
+    const openModal = (item) => {
+      modalCat.textContent = item.category;
+      modalAr.textContent = item.arabicTitle;
+      modalTitle.textContent = item.title;
+      modalTag.textContent = item.tag;
+      modalDesc.textContent = item.description;
+
+      if (item.image) {
+        modalMedia.innerHTML = `<img src="${esc(item.image)}" alt="${esc(item.title)}" class="gd-modal-img">`;
+      } else {
+        modalMedia.innerHTML = `
+          <div class="gd-canvas ${esc(item.theme)} gd-modal-canvas">
+            <div class="gd-canvas-art" aria-hidden="true"></div>
+            <div class="gd-canvas-top">
+              <span class="gd-canvas-idx">${esc(item.index)}</span>
+              <span class="gd-canvas-cat">${esc(item.category)}</span>
+            </div>
+            <div class="gd-canvas-center">
+              <span class="gd-canvas-ar font-arabic" dir="rtl" lang="ar">${esc(item.arabicTitle)}</span>
+              <span class="gd-canvas-title">${esc(item.title)}</span>
+            </div>
+            <div class="gd-canvas-bottom">
+              <span>${esc(item.tag)}</span>
+              <span class="gd-slot-pill">Ready for Artwork</span>
+            </div>
+          </div>`;
+      }
+
+      modal.hidden = false;
+      window.requestAnimationFrame(() => modal.classList.add('is-open'));
+      document.body.style.overflow = 'hidden';
+    };
+
+    grid.querySelectorAll('.gd-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        const idx = Number(card.getAttribute('data-gd-index'));
+        if (DATA.graphicDesign[idx]) openModal(DATA.graphicDesign[idx]);
+      });
+    });
+
+    closers.forEach((btn) => btn.addEventListener('click', closeModal));
+    if (modalCta) {
+      modalCta.addEventListener('click', () => {
+        const select = document.getElementById('clientService');
+        if (select) select.value = 'Digital Design & Creative Production';
+        closeModal();
+      });
+    }
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.hidden) closeModal();
+    });
+  };
+
+  const initGraphicDesignFilters = () => {
+    const bar = document.querySelector('[data-gd-filter-bar]');
+    if (!bar) return;
+
+    const buttons = bar.querySelectorAll('.gd-filter-btn');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-gd-filter');
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
+
+        document.querySelectorAll('.gd-card').forEach((card) => {
+          const cat = card.getAttribute('data-gd-category');
+          const show = filter === 'all' || cat === filter;
+          card.classList.toggle('is-hidden', !show);
+          if (show) {
+            window.requestAnimationFrame(() => card.classList.add('is-visible'));
+          }
+        });
+      });
+    });
+  };
+
+  /* ------------------------------------------------------------------------
+     SUCCESS PARTNERS LOGO CURTAIN
+  ------------------------------------------------------------------------- */
+  const renderPartners = () => {
+    const track = document.querySelector('[data-partners-track]');
+    if (!track || !DATA || !DATA.partners || !DATA.partners.length) return;
+
+    const buildGroup = (isClone) => {
+      const items = DATA.partners
+        .map((partner) => {
+          const inner = `
+            <div class="partner-tile" title="${esc(partner.name)}">
+              <img src="${esc(partner.logo)}" alt="${isClone ? '' : esc(partner.name)}" class="partner-logo" loading="lazy" decoding="async">
+            </div>`;
+          return partner.url
+            ? `<a href="${esc(partner.url)}" target="_blank" rel="noopener noreferrer" class="partner-link" aria-label="${esc(partner.name)}">${inner}</a>`
+            : inner;
+        })
+        .join('');
+      return `<div class="partners-group"${isClone ? ' aria-hidden="true"' : ''}>${items}</div>`;
+    };
+
+    track.innerHTML = `${buildGroup(false)}${buildGroup(true)}`;
+  };
+
   const renderProducts = () => {
     const container = document.querySelector('[data-products-container]');
     if (!container || !DATA || !DATA.products.length) return;
@@ -540,7 +730,9 @@
         }
       });
       // Map secondary sections cleanly
-      if (activeId === 'why-us' || activeId === 'founder') {
+      if (activeId === 'partners') {
+        activeId = 'graphic-design';
+      } else if (activeId === 'why-us' || activeId === 'founder') {
         activeId = 'products';
       }
       navLinks.forEach((link) => {
@@ -598,7 +790,7 @@
      7. SCROLL REVEAL OBSERVER
   ------------------------------------------------------------------------- */
   const initScrollReveals = () => {
-    const targets = document.querySelectorAll('[data-reveal], .service-card, .project-card');
+    const targets = document.querySelectorAll('[data-reveal], .service-card, .project-card, .gd-card');
     if (!targets.length) return;
 
     if (prefersReducedMotion || !('IntersectionObserver' in window)) {
@@ -846,12 +1038,15 @@
     renderMarquee();
     renderServices();
     renderPortfolio();
+    renderGraphicDesign();
+    renderPartners();
     renderProducts();
     renderStrengths();
     initFooterYear();
     initConceptCycler();
     initNavigation();
     initPortfolioFilters();
+    initGraphicDesignFilters();
     initScrollReveals();
     initAnimatedMarks();
     initHeroCanvas();

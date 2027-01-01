@@ -110,6 +110,7 @@
         "founder": { "@id": "https://elbeshstudio.github.io/#founder" },
         "sameAs": [
           "https://www.instagram.com/elbeshstudio/",
+          "https://www.linkedin.com/company/elbesh-studio/",
           "https://www.instagram.com/Hossam_Elbesh/",
           "https://hossamelbesh.github.io/",
           "https://wa.me/201013758838"
@@ -291,7 +292,8 @@
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#services" class="nav-link">Services</a></li>
           <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-          <li><a href="#products" class="nav-link">Digital Products</a></li>
+          <li><a href="#graphic-design" class="nav-link">Design</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
 
@@ -632,15 +634,114 @@
     </section>
 
     <!-- ----------------------------------------------------------------------
-         SECTION 05 — DIGITAL PRODUCTS (White Showcase)
+         SECTION 04 — GRAPHIC DESIGN & VISUAL IDENTITY (White Editorial Gallery)
     ----------------------------------------------------------------------- -->
-    <section id="products" class="section section-light products" aria-labelledby="products-heading">
+    <section id="graphic-design" class="section section-light graphic-design" aria-labelledby="graphic-heading">
       <div class="container">
 
         <div class="section-top" data-reveal>
           <div class="section-header-split">
             <div class="section-kicker">
               <span class="kicker-index">04</span>
+              <span class="kicker-line" aria-hidden="true"></span>
+              <span class="kicker-label">Graphic Design &amp; Visuals</span>
+            </div>
+            <p class="about-arabic-callout font-arabic" dir="rtl" lang="ar">
+              تصاميم جرافيك تحكي قصة علامتك
+            </p>
+          </div>
+
+          <div class="section-top-grid">
+            <h2 id="graphic-heading" class="section-title title-dark">
+              Graphic Design That<br>
+              Commands <mark class="hl-circle"><span class="text-cyan-ink">Attention.</span></mark>
+            </h2>
+
+            <div class="gd-toolbar">
+              <p class="section-lead text-muted-dark">
+                From bilingual brand identities and scroll-stopping social media grids to print
+                collateral and ad campaigns — every pixel crafted to
+                <mark class="hl" style="--md: 0.2s">elevate your brand</mark>.
+              </p>
+
+              <div class="gd-filter-bar" role="tablist" aria-label="Filter graphic design work" data-gd-filter-bar>
+                <button type="button" class="gd-filter-btn is-active" data-gd-filter="all" role="tab"
+                  aria-selected="true">All</button>
+                <button type="button" class="gd-filter-btn" data-gd-filter="identity" role="tab"
+                  aria-selected="false">Visual Identity</button>
+                <button type="button" class="gd-filter-btn" data-gd-filter="social" role="tab"
+                  aria-selected="false">Social Media</button>
+                <button type="button" class="gd-filter-btn" data-gd-filter="ads" role="tab"
+                  aria-selected="false">Advertising</button>
+                <button type="button" class="gd-filter-btn" data-gd-filter="print" role="tab"
+                  aria-selected="false">Print</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graphic Design Editorial Showcase Grid -->
+        <div class="gd-grid" data-gd-grid>
+          <!-- Dynamically rendered from STUDIO_DATA.graphicDesign -->
+        </div>
+
+        <!-- Graphic Design Highlights Strip + CTA -->
+        <div class="gd-bottom-bar" data-reveal>
+          <div class="gd-disciplines">
+            <span class="gd-chip">Brand Identity</span>
+            <span class="gd-chip">Social Media Kits</span>
+            <span class="gd-chip">Logo Systems</span>
+            <span class="gd-chip">Ad Campaigns</span>
+            <span class="gd-chip">Packaging &amp; Print</span>
+            <span class="gd-chip">Thumbnails &amp; Covers</span>
+          </div>
+
+          <a href="#contact" class="btn btn-dark" data-gd-inquire data-cursor-text="Order">
+            <span>Request a Design</span>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         SUCCESS PARTNERS — INFINITE LOGO CURTAIN
+    ----------------------------------------------------------------------- -->
+    <section id="partners" class="partners-section" aria-labelledby="partners-heading">
+      <div class="container partners-header" data-reveal>
+        <div class="section-header-split">
+          <div class="section-kicker kicker-light">
+            <span class="kicker-index">★</span>
+            <span class="kicker-line" aria-hidden="true"></span>
+            <span class="kicker-label" id="partners-heading">Success Partners &amp; Clients</span>
+          </div>
+          <p class="about-arabic-callout is-light font-arabic" dir="rtl" lang="ar">
+            شركاء النجاح الذين وثقوا بنا
+          </p>
+        </div>
+      </div>
+
+      <div class="partners-curtain" aria-label="Success partners logo marquee">
+        <div class="partners-track" data-partners-track>
+          <!-- Dynamically populated from STUDIO_DATA.partners for seamless loop -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------------
+         SECTION 05 — DIGITAL PRODUCTS (Light Gray Showcase)
+    ----------------------------------------------------------------------- -->
+    <section id="products" class="section section-gray products" aria-labelledby="products-heading">
+      <div class="container">
+
+        <div class="section-top" data-reveal>
+          <div class="section-header-split">
+            <div class="section-kicker">
+              <span class="kicker-index">05</span>
               <span class="kicker-line" aria-hidden="true"></span>
               <span class="kicker-label">Digital Products</span>
             </div>
@@ -678,7 +779,7 @@
         <div class="section-top" data-reveal>
           <div class="section-header-split">
             <div class="section-kicker kicker-light">
-              <span class="kicker-index">05</span>
+              <span class="kicker-index">06</span>
               <span class="kicker-line" aria-hidden="true"></span>
               <span class="kicker-label">Why Elbesh Studio</span>
             </div>
@@ -713,7 +814,7 @@
 
         <div class="section-header-split" data-reveal>
           <div class="section-kicker">
-            <span class="kicker-index">06</span>
+            <span class="kicker-index">07</span>
             <span class="kicker-line" aria-hidden="true"></span>
             <span class="kicker-label">Founder &amp; Leadership</span>
           </div>
@@ -822,7 +923,7 @@
 
         <div class="section-header-split" data-reveal>
           <div class="section-kicker kicker-light">
-            <span class="kicker-index">07</span>
+            <span class="kicker-index">08</span>
             <span class="kicker-line" aria-hidden="true"></span>
             <span class="kicker-label">Let's Work Together</span>
           </div>
@@ -993,6 +1094,56 @@
             Creative &amp; Digital Solutions.<br>
             We Build Brands. We Create Impact.
           </p>
+
+          <!-- Footer Social Media Icons -->
+          <div class="footer-socials" aria-label="Elbesh Studio social media links">
+            <a href="https://www.linkedin.com/company/elbesh-studio/" target="_blank" rel="noopener noreferrer"
+              class="social-icon-btn" aria-label="Elbesh Studio on LinkedIn" title="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+
+            <a href="https://www.instagram.com/elbeshstudio/" target="_blank" rel="noopener noreferrer"
+              class="social-icon-btn" aria-label="Elbesh Studio on Instagram" title="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+
+            <a href="https://wa.me/201013758838" target="_blank" rel="noopener noreferrer"
+              class="social-icon-btn" aria-label="Chat with Elbesh Studio on WhatsApp" title="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+            </a>
+
+            <a href="mailto:ElbeshStudio@gmail.com"
+              class="social-icon-btn" aria-label="Email Elbesh Studio" title="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+            </a>
+
+            <a href="https://hossamelbesh.github.io/" target="_blank" rel="noopener noreferrer"
+              class="social-icon-btn" aria-label="Founder Personal Website" title="Founder Website">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18" />
+              </svg>
+            </a>
+          </div>
         </div>
 
         <div class="footer-col">
@@ -1002,6 +1153,7 @@
             <li><a href="#about">About</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#graphic-design">Graphic Design</a></li>
             <li><a href="#products">Digital Products</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
@@ -1010,6 +1162,8 @@
         <div class="footer-col">
           <h3 class="footer-heading">Connect</h3>
           <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/company/elbesh-studio/" target="_blank"
+                rel="noopener noreferrer">LinkedIn</a></li>
             <li><a href="https://wa.me/201013758838" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
             <li><a href="https://www.instagram.com/elbeshstudio/" target="_blank" rel="noopener noreferrer">Studio
                 Instagram</a></li>
@@ -1084,6 +1238,36 @@
       </p>
     </section>
   </noscript>
+
+  <!-- Graphic Design Lightbox Modal -->
+  <div class="gd-modal" id="gdModal" role="dialog" aria-modal="true" aria-labelledby="gdModalTitle" hidden>
+    <div class="gd-modal-backdrop" data-gd-close></div>
+    <div class="gd-modal-dialog">
+      <button type="button" class="gd-modal-close" data-gd-close aria-label="Close preview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="gd-modal-media" data-gd-modal-media></div>
+      <div class="gd-modal-body">
+        <div class="gd-modal-meta">
+          <span class="gd-modal-cat" data-gd-modal-cat></span>
+          <span class="gd-modal-ar font-arabic" dir="rtl" lang="ar" data-gd-modal-ar></span>
+        </div>
+        <h3 class="gd-modal-title" id="gdModalTitle" data-gd-modal-title></h3>
+        <p class="gd-modal-tag" data-gd-modal-tag></p>
+        <p class="gd-modal-desc" data-gd-modal-desc></p>
+        <a href="#contact" class="btn btn-primary" data-gd-modal-cta>
+          <span>Request Similar Design</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
 
   <!-- Scripts -->
   <script src="./assets/js/data.js"></script>

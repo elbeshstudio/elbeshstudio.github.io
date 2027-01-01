@@ -16,6 +16,7 @@ window.STUDIO_DATA = {
     whatsappUrl: 'https://wa.me/201013758838',
     instagramUrl: 'https://www.instagram.com/elbeshstudio/',
     instagramHandle: '@elbeshstudio',
+    linkedinUrl: 'https://www.linkedin.com/company/elbesh-studio/',
     email: 'ElbeshStudio@gmail.com',
     location: 'Damietta, Egypt',
   },
@@ -246,6 +247,104 @@ window.STUDIO_DATA = {
       image: null, // Replace with './assets/images/projects/veyro.jpg'
       tagline: 'Bold Brand Identity & Digital Flagship',
     },
+  ],
+
+  /**
+   * GRAPHIC DESIGN SHOWCASE
+   * To replace a placeholder with a real artwork/mockup later:
+   * 1. Place the image inside `assets/images/designs/` (e.g. `identity-01.jpg`)
+   * 2. Set `image: './assets/images/designs/identity-01.jpg'`
+   * When `image` is null, a bespoke editorial design canvas renders automatically.
+   */
+  graphicDesign: [
+    {
+      index: '01',
+      title: 'Brand Identity System',
+      arabicTitle: 'هوية بصرية متكاملة',
+      category: 'Visual Identity',
+      filter: 'identity',
+      ratio: '4/5',
+      theme: 'gd-identity',
+      tag: 'Logo • Guidelines • Typography',
+      description: 'Complete visual identity systems built for clarity, memorability, and consistent presence across print and digital touchpoints.',
+      image: null, // Replace with './assets/images/designs/identity-01.jpg'
+    },
+    {
+      index: '02',
+      title: 'Social Media Campaign Grid',
+      arabicTitle: 'حملات السوشيال ميديا',
+      category: 'Social Media',
+      filter: 'social',
+      ratio: '4/5',
+      theme: 'gd-social',
+      tag: 'Posts • Carousels • Stories',
+      description: 'Scroll-stopping social media visuals crafted to strengthen brand recognition, engage audiences, and drive measurable action.',
+      image: null, // Replace with './assets/images/designs/social-01.jpg'
+    },
+    {
+      index: '03',
+      title: 'Advertising Key Visuals',
+      arabicTitle: 'التصميم الإعلاني',
+      category: 'Advertising',
+      filter: 'ads',
+      ratio: '1/1',
+      theme: 'gd-ads',
+      tag: 'Campaigns • Posters • Launch Ads',
+      description: 'High-impact promotional artwork and campaign key visuals engineered to capture attention instantly on feeds and billboards.',
+      image: null, // Replace with './assets/images/designs/ads-01.jpg'
+    },
+    {
+      index: '04',
+      title: 'Packaging & Print Collateral',
+      arabicTitle: 'المطبوعات والتغليف',
+      category: 'Print & Packaging',
+      filter: 'print',
+      ratio: '4/5',
+      theme: 'gd-print',
+      tag: 'Cards • Brochures • Packaging',
+      description: 'Tactile print-ready stationery, company profiles, book layouts, and packaging designs produced with sharp attention to detail.',
+      image: null, // Replace with './assets/images/designs/print-01.jpg'
+    },
+    {
+      index: '05',
+      title: 'YouTube & Content Covers',
+      arabicTitle: 'أغلفة المحتوى واليوتيوب',
+      category: 'Social Media',
+      filter: 'social',
+      ratio: '16/10',
+      theme: 'gd-covers',
+      tag: 'Thumbnails • Reels Covers • Banners',
+      description: 'Bold, high-CTR thumbnails and channel artwork that elevate creator and brand storytelling across video platforms.',
+      image: null, // Replace with './assets/images/designs/covers-01.jpg'
+    },
+    {
+      index: '06',
+      title: 'Logo Marks & Monograms',
+      arabicTitle: 'تصميم الشعارات',
+      category: 'Visual Identity',
+      filter: 'identity',
+      ratio: '1/1',
+      theme: 'gd-logo',
+      tag: 'Wordmarks • Arabic & Latin • Symbols',
+      description: 'Timeless bilingual Arabic and English logo marks designed on geometric grids for lasting brand equity at any scale.',
+      image: null, // Replace with './assets/images/designs/logo-01.jpg'
+    },
+  ],
+
+  /**
+   * SUCCESS PARTNERS / CLIENTS LOGO CURTAIN
+   * Temporarily uses `./assets/images/LogoLoader.png` until real partner logos are added.
+   * Replace `logo` with `./assets/images/partners/client-name.png` (transparent PNG/SVG recommended).
+   */
+  partners: [
+    { name: 'ELBESH STUDIO', logo: './assets/images/LogoLoader.png', url: null },
+    { name: 'Partner Slot 02', logo: './assets/images/LogoLoader.png', url: null },
+    { name: 'Partner Slot 03', logo: './assets/images/LogoLoader.png', url: null },
+    { name: 'Partner Slot 04', logo: './assets/images/LogoLoader.png', url: null },
+    { name: 'Partner Slot 05', logo: './assets/images/LogoLoader.png', url: null },
+    { name: 'Partner Slot 06', logo: './assets/images/LogoLoader.png', url: null },
+    { name: 'Partner Slot 07', logo: './assets/images/LogoLoader.png', url: null },
+    { name: 'Partner Slot 08', logo: './assets/images/LogoLoader.png', url: null },
   ],
 
   /**
